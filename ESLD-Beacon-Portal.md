@@ -1,5 +1,3 @@
-# ESLD Beacon Portal
-
 Welcome to the ESLD Beacon Wiki!
 
 ## Overview
