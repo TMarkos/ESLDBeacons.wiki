@@ -6,6 +6,7 @@ This mod allows players to create a network of beacons which can transfer nearby
 
 * Line of Sight - No transfer through planets, moons or the sun.
 * Gravity - Beacons will not operate above certain gravitational limits.
+* Velocity Changes - No free orbit insertions!  Transfers retain their source velocity, which can be massive.
 * Fuel - Beacons utilize a highly compressed version of Karbonite called Karborundum to transfer ships.  
 * Ship Size - Larger ships will incur higher fuel costs.
 * Ship Weight - Heavier ships will incur higher fuel costs.
