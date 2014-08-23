@@ -1,4 +1,4 @@
-Welcome to the ESLD Beacon Wiki!
+Welcome to the ESLD Beacon Wiki!  If you'd like a quick primer on how to use the mod, [[click here|Basics]].
 
 ## Overview
 
