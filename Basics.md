@@ -1,7 +1,7 @@
 Using the beacons is pretty simple.  Follow the steps below to get warping around in no time.
 
 1. Set up at least two beacons at different points.
-2. Make sure they have some amount of Karborundum.  Note that if you have Karbonite installed, you will have to get the Karborundum by refining it from Karbonite with a distiller.  If you have FTT installed, you'll have to go even farther...
+2. Make sure they have some amount of Karborundum.  Karborundum is not found on Kerbin, but is located in trace amounts on the surfaces of Eve and Eeloo, as well as in some asteroids within the Kerbol system.
 3. Bring a ship with any of the stock antennas within load distance (2.3km) of one of the beacons.
 4. Right click the antenna and select "Initialize Hailer."  You should see the beacon register in the menu.  Attempt to approach within 200m of the beacon and kill your relative velocity.  
 5. When ready to warp, click "Beacon Interface".  You should see your other beacon(s) displayed.  If their names are in red, you need more Karborundum to warp.  If they're grey, then a celestial body is blocking your line of sight and you need to wait for a better alignment.
