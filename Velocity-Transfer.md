@@ -2,6 +2,6 @@ There are two modes of beacon transfer - with an Alignment Matrix (hereafter AMU
 
 The much more interesting case to discuss, however, is what happens when you have the AMU off.  In this case, your velocity is preserved and you will (in most cases) merrily shoot away from the beacon at incredible speeds.  For a quick overview on how this is calculated and how you can minimize the amount of difference, please see the chart below (click to expand).
 
-Please note that the chart is using velocity mechanics for interplanetary beacons.  For local beacons (i.e. the LB-10) the final vector for the destination beacon is NOT taken into account.  In all other respects they operate similarly, so transfers to a moon will take the moon's velocity vector into account.  
+Please note that the chart is using velocity mechanics for interplanetary beacons.  For local beacons (i.e. within the same SoI) the final vector for the destination beacon is NOT taken into account.    
 
 [![](https://raw.githubusercontent.com/TMarkos/JumpBeacon/master/Documentation/velchart.png)](https://raw.githubusercontent.com/TMarkos/JumpBeacon/master/Documentation/velchart.png)
